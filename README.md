@@ -189,7 +189,7 @@ Add your screenshots to `docs/screenshots/` and update the paths.
 
 ## Documentation
 
-- Full project report: [`docs/DriveXchange_Project_Report.docx`](docs/DriveXchange_Project_Report.docx)
+- Full project report: [`docs/DriveXchange_Project_Report.pdf`](docs/DriveXchange_Project_Report.pdf)
 - Presentation: [`docs/DriveXchange_Presentation.pptx`](docs/DriveXchange_Presentation.pptx)
 - Diagrams: [`docs/diagrams`](docs/diagrams)
 
