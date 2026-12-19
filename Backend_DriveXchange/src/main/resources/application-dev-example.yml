@@ -1,0 +1,37 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/<database_name>
+    username: postgres
+    password: <postgres_password>
+    driver-class-name: org.postgresql.Driver
+  
+  jpa:
+    hibernate:
+      ddl-auto: update # Automatically updates DB schema based on your entities during development
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+
+  # ---- allow photo uploads (default Spring limit is only 1MB) ----
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 30MB
+
+# ---- Cloudinary (values come from environment variables, like your Razorpay keys) ----
+cloudinary:
+  cloud-name: ${CLOUDINARY_CLOUD_NAME}
+  api-key: ${CLOUDINARY_API_KEY}
+  api-secret: ${CLOUDINARY_API_SECRET}
+
+# Dummy values for local testing safely tucked away from production
+payment:
+  gateway: razorpay
+  api-key: ${RAZORPAY_KEY_ID}
+  key-secret: ${RAZORPAY_KEY_SECRET}
+
+app:
+  jwt:
+    # A local key just for development testing
+    secret: <secret_key>
