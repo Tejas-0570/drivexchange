@@ -55,7 +55,6 @@ DriveXchange connects car sellers and buyers on one trusted platform. Sellers pu
 | Database | PostgreSQL |
 | Frontend | React |
 | Payments | Razorpay (test mode) |
-| API docs | springdoc-openapi (Swagger UI) |
 | Build and VCS | Maven, Git, GitHub |
 
 ## Architecture
@@ -120,7 +119,7 @@ Base path: `/api/v1`. Protected endpoints need `Authorization: Bearer <token>`.
 
 ```bash
 git clone https://github.com/Tejas-0570/drivexchange
-cd drivexchange/backend
+cd drivexchange/Backend_DriveXchange
 
 # 1. Create the database
 #    CREATE DATABASE drivexchange;
@@ -135,12 +134,12 @@ cd drivexchange/backend
 ### Frontend
 
 ```bash
-cd drivexchange/frontend
+cd drivexchange/Frontend_DriveXchange
 npm install
 npm start        # or: npm run dev
 ```
 
-Set the backend URL (`http://localhost:8080/api/v1`) and the Razorpay key id in the frontend environment file.
+Set the backend URL (`http://localhost:8081/api/v1`) and the Razorpay key id in the frontend environment file.
 
 ### Testing the webhook locally
 
@@ -150,12 +149,10 @@ Razorpay must reach your backend. Expose it with a tunnel such as ngrok and regi
 
 ## Project structure
 
-Adjust this to match your repository.
-
 ```
 DriveXchange/
-  backend/            Spring Boot application
-  frontend/           React application
+  Backend_DriveXchange/            Spring Boot application
+  Frontend_DriveXchange/           React application
   docs/
     DriveXchange_Project_Report.docx
     DriveXchange_Presentation.pptx
